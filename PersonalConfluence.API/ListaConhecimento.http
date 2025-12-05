@@ -1,0 +1,11 @@
+@PersonalConfluence.API_HostAddress = http://localhost:5003/api/listadeconhecimento
+
+POST {{PersonalConfluence.API_HostAddress}}
+Accept: application/json
+
+{
+  "nome": "Lista 1",
+  "descricao": "Descrição 1"
+}
+
+###
